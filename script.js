@@ -5,7 +5,6 @@
   if (!cards.length) return;
 
   if (reduce || !('IntersectionObserver' in window)) {
-    cards.forEach(function (card) { card.classList.add('is-visible'); });
     return;
   }
 
